@@ -1,2 +1,1 @@
 # PChomePay-for-OpenCart
-test
